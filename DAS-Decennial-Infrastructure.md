@@ -11,7 +11,7 @@ The application of the DAS to a particular set of inputs with a particular confi
 
 # AWS
 
-In the AWS environment, the DAS makes direct use of EC2/EBS (compute), S3 (storage), and EMR (high performance parallel compute). Resources shared across runs include 2-3 Gurobi license servers and a custom dashboard application (Apache) with an accompanying database server (Amazon RDS). The DAS used Amazon's SQS and SNS (communication) services to report to the dashboard application and Splunk to report to TI's NOC and SOC.
+In the AWS environment, the DAS makes direct use of EC2/EBS (compute), S3 (storage), and EMR (high performance parallel compute). Resources shared across runs include 2-3 Gurobi license servers and a custom dashboard application (Apache) with an accompanying database server (Amazon RDS). The DAS uses Amazon's SQS and SNS (communication) services to report to the dashboard application and also uses Splunk (provided by the TI cloud) for logging.
 
 DAS development relies on shared DevOps services provided by the TI cloud. These include:
 * a Github Enterprise server used for source code management, issues and workflow (Kanban), and configuration management
