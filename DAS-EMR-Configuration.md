@@ -4,13 +4,13 @@ Currently, EMR nodes are provisioned with 96 CPU cores, 768GB of RAM, and 4TB of
 
 The EMR configuration is divided into three components: node configuration, Spark configuration, and Java configuration. These rely on files and scripts fetched from Amazon S3.
 
-Node configuration consists of a sequence of bootstrap scripts applied to the nodes launched from the standard AWS EMR instance image. It consists of:
-1. a hardening script provided by the TI Cloud Engineering team
-2. a software setup script provided by the DAS team which:
-  * installs the necessary DAS components, libraries, and software tools
-  * configures necessary cluster permissions and keys
-  * sets up the license configuration for the Gurobi optimizer
-  * applies other DAS-specific node settings.
+Node configuration consists of a sequence of six DAS bootstrap scripts applied to the nodes launched from the standard AWS EMR instance image which do the following:
+  * install and update certificates
+  * download DAS software from S3 and install the necessary DAS components, Python libraries, and software tools on each node
+  * install and configure security software and perform hardening on the operating system
+  * configure necessary cluster permissions and keys and start required servers and daemons
+  * set up the license configuration for the Gurobi optimizer
+  * apply other DAS-specific node settings.
 
 The bootstrap configuration file can be found in `/etc/profile.d/census_das.sh` where it can be included by shell or Python scripts.
 
