@@ -10,7 +10,7 @@ For the P.L. 94-171 redistricting data release, the inputs to the DAS consist of
 
 The set of queries in the strategy constitute the workload for a particular DAS mission.
 
-Before the TDA runs, the input CEFs and GRF-C are validated, checking the numeric ranges of CEF fields and that geographic locations referenced in the CEF are defined in the GRF-C data. Note that for the redistricting run, the DAS uses a subset of the CEF fields (the other fields support other Census business processes.
+Before the TDA runs, the input CEFs and GRF-C are validated, checking the numeric ranges of CEF fields and that geographic locations referenced in the CEF are defined in the GRF-C data. Note that for the redistricting run, the DAS uses a subset of the CEF fields; other fields support other Census business processes.
 
 For the PL94-171 redistricting data release, the DAS produces four privacy-protected microdata detail files (MDFs):
 1. Individual Person microdata for the US
@@ -23,12 +23,15 @@ The TDA algorithm is run four times to generate the privacy-protected MDFs liste
 Each run shares the following steps (where the results of  steps 1 & 2 can be reused across runs).
 
 1. The input files are combined to create an internal representation of the approximately 330 million people and 140 million households in the United States and its territories. 
-2. For each geographic level and each region (node) within each level, each workload query is executed to produce a histogram whose counts are then perturbed based on the privacy loss budget associated with the query and geographic level. These are the noisy measurements for the node.
-3. The noisy measurements are then used to generate microdata for the output MDF files which are consistent with both the specified invariants and the microdata generated at previous levels of the geographic hierarchy. This is done by translating the constraints into a complex linear system which is then solved by the Gurobi optimization library. In order to avoid certain kinds of bias,  queries are optimized in several passes with specific orderings. These are the query orderings specified above and may differ across geographic levels.
-4. The output microdata are then analyzed and validated by comparing them against the original input data in order to quantify their accuracy and to check that the required invariants and other constraints  still hold.
+2. For each geographic level and each region (node) within each level, each workload query is executed to produce a histogram counting each combination of values for the variables in the query.
+3. the counts in these histograms are then perturbed based on the privacy loss budget associated with the query and geographic level. These are the **noisy measurements** for the node.
+4. The noisy measurements are then optimized to produce well-formed (integral non-negative) values to be used in synthesizing the MDF. This is done by translating the constraints into a complex linear system which is then solved by the Gurobi optimization library. In order to avoid certain kinds of bias,  queries are added to the linear system in particular orders and optimized in several passes. These are the query orderings specified above and they may differ across geographic levels.
+5. The optimized measurements are then used to synthesize records for the MDF (Microdata Detail File) which will be used to generate published tabulations.
+6. These records are then written to S3 in the MDF format (and possibly others). The unoptimized noisy measurements are also saved for later release.
+6. For tuning experiments, the output microdata may be compared against the original inputs to quantify their accuracy.
 
-For the PL94-171 redistricting data release, the workload consisted of 10 queries (with 1,078 possible values not right) across 100,000 geographic regions at 7 levels. Thus, the noisy measurements were 
+For the PL94-171 redistricting data release, the workload consisted of 10 queries (with 2,477 possible values) across about 6 million geographic regions at 6 levels (5 for Puerto Rico). Thus, the noisy measurements consist of roughly 18 million cells (This isn't quite right).
 
-After the four MDF files have been generated, they are copied to AWS S3 together with the noisy measurements and other artifacts from the DAS run. These include configuration files, execution logs, and save application sources and libraries.
+After the four MDF files have been generated, they are copied to AWS S3 together with the noisy measurements and other artifacts from the DAS run. These include configuration files, execution logs, and save application sources and libraries. The contents of this source release was extracted from these logs for the officially published P.L. 94-171 data run.
 
 
