@@ -1,12 +1,15 @@
-The DAS is a Python Spark (PySpark) application that runs on Amazon Web Services (AWS) Elastic Map Reduce (EMR). The DAS cluster employs a single Driver node and multiple Core nodes for bo>th data storage and computation. Processing proceeds in parallel across the core nodes managed by the driver node and the EMR infrastructure. Inputs are provided and outputs are saved in AWS S3 at locations specified as part of the configuration of a given run of the DAS.
+The DAS is a Python Spark (PySpark) application that runs on Amazon Web Services (AWS) Elastic Map Reduce (EMR). The DAS cluster employs a single Driver node and multiple Core nodes for both data storage and computation. Processing proceeds in parallel across the core nodes managed by the driver node and the EMR infrastructure. Inputs are provided and outputs are saved in AWS S3 at locations specified as part of the configuration of a given run of the DAS.
 
-For the PL94-171 redistricting data release, the inputs to the DAS consist of:
+For the P.L. 94-171 redistricting data release, the inputs to the DAS consist of:
 1. Decennial survey data as 52 CEFs (Census Edited Files), as described here.
 2. Geographic data (GRF-C files) indicating geographic IDs in a hierarchy: nation, state, county, etc.
-3. A strategy consisting of a set of queries used to generate histograms and a privacy loss budget associated with each query for each geographic level.
-4. A query ordering specifying the order in which queries are optimized to produce well-formed (non-negative integral) histogram counts.
+3. A **strategy** consisting of:
+  * a set of queries used to generate histograms and a privacy loss budget associated with each query at each geographic level.
+ * a **query ordering** specifying the order in which queries are added to the optimization problem used to generate well-formed (non-negative integral) histogram counts.
+ * a set of **invariants** and **constraints** which the output histograms must satisfy.
 
-The strategy and query ordering together constitute the workload for a particular DAS run.
+The set of queries in the strategy constitute the workload for a particular DAS mission.
+
 Before the TDA runs, the input CEFs and GRF-C are validated, checking the numeric ranges of CEF fields and that geographic locations referenced in the CEF are defined in the GRF-C data. Note that for the redistricting run, the DAS uses a subset of the CEF fields (the other fields support other Census business processes.
 
 For the PL94-171 redistricting data release, the DAS produces four privacy-protected microdata detail files (MDFs):
