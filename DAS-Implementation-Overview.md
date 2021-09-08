@@ -4,9 +4,9 @@ For the P.L. 94-171 redistricting data release, the inputs to the DAS consist of
 1. Decennial survey data as 52 CEFs (Census Edited Files), as described here.
 2. Geographic data (GRF-C files) indicating geographic IDs in a hierarchy: nation, state, county, etc.
 3. A **strategy** consisting of:
- * a set of queries used to generate histograms and a privacy loss budget associated with each query at each geographic level.
- * a **query ordering** specifying the order in which queries are added to the optimization problem used to generate well-formed (non-negative integral) histogram counts.
- * a set of **invariants** and **constraints** which the output histograms must satisfy.
+    * a set of queries used to generate histograms and a privacy loss budget associated with each query at each geographic level.
+    * a **query ordering** specifying the order in which queries are added to the optimization problem used to generate well-formed (non-negative integral) histogram counts.
+    * a set of **invariants** and **constraints** which the output histograms must satisfy.
 
 The set of queries in the strategy constitute the workload for a particular DAS mission.
 
