@@ -14,4 +14,25 @@ Node configuration consists of a sequence of six DAS bootstrap scripts applied t
 
 The bootstrap configuration file can be found in `/etc/profile.d/census_das.sh` where it can be included by shell or Python scripts.
 
-In order to run reliably, we've found it necessary to modify some of the default Java configurations used by EMR. These can be found...
+In order to run reliably, we've found it necessary to modify some of the default Java configurations used by EMR. 
+
+Spark and Java configurations can be define in run cluster script. 
+  * Spark configuration section in run cluster we have to set variables in spark resources section if they are not set default.
+  * Find the right python driver for spark (PYSPARK_DRIVER_PYTHON) and spark submit location. (ex: SPARK_SUBMIT=/usr/bin/spark-submit)
+  * Assign values to below variables 
+    EXECUTOR_CORES      
+    EXECUTORS_PER_NODE
+    DRIVER_CORES
+    DRIVER_MEMORY
+    EXECUTOR_MEMORY
+    EXECUTOR_MEMORY_OVERHEAD
+    DEFAULT_PARALLELISM
+  * EMR comes with some default java configurations but we have to add extra options. See sample extra java options below
+    -XX:+UseG1GC 
+    -XX:+UnlockDiagnosticVMOptions 
+    -XX:+G1SummarizeConcMark 
+    -XX:InitiatingHeapOccupancyPercent=35 
+    -verbose:gc 
+    -XX:+PrintGCDetails 
+    -XX:+PrintGCDateStamps  
+    -XX:OnOutOfMemoryError
