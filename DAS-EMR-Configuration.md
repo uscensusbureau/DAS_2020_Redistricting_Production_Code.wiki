@@ -17,24 +17,24 @@ The bootstrap configuration file can be found in `/etc/profile.d/census_das.sh` 
 In order to run reliably, we've found it necessary to modify some of the default Java configurations used by EMR. 
 
 Spark and Java configurations can be define in run cluster script. 
-  * Spark configuration section in run cluster 
+  * Spark configuration section in run cluster  
     We have to set variables in spark resources section if they are not set default.
-  * Find the right python driver for spark and spark submit location. 
+  * Find the right python driver for spark and spark submit location.   
     PYSPARK_DRIVER_PYTHON, SPARK_SUBMIT
-  * Assign default values to below variables 
+  * Assign default values to below variables  
     EXECUTOR_CORES      
-    EXECUTORS_PER_NODE
-    DRIVER_CORES
-    DRIVER_MEMORY
-    EXECUTOR_MEMORY
-    EXECUTOR_MEMORY_OVERHEAD
+    EXECUTORS_PER_NODE   
+    DRIVER_CORES    
+    DRIVER_MEMORY     
+    EXECUTOR_MEMORY    
+    EXECUTOR_MEMORY_OVERHEAD   
     DEFAULT_PARALLELISM
-  * EMR comes with some default java configurations but we have to add extra options. See sample extra java options below
-    -XX:+UseG1GC 
-    -XX:+UnlockDiagnosticVMOptions 
-    -XX:+G1SummarizeConcMark 
-    -XX:InitiatingHeapOccupancyPercent=35 
-    -verbose:gc 
-    -XX:+PrintGCDetails 
-    -XX:+PrintGCDateStamps  
+  * EMR comes with some default java configurations but we have to add extra options. See sample extra java options below    
+    -XX:+UseG1GC    
+    -XX:+UnlockDiagnosticVMOptions    
+    -XX:+G1SummarizeConcMark     
+    -XX:InitiatingHeapOccupancyPercent=35     
+    -verbose:gc     
+    -XX:+PrintGCDetails    
+    -XX:+PrintGCDateStamps      
     -XX:OnOutOfMemoryError
