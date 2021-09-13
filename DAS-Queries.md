@@ -1,3 +1,5 @@
 Most of the DAS processing revolves around **queries** which are selections of variables applied to a particular geographic region (geounit) to yield a histogram for different combinations of the variables' values. For example, the query `votingage * cenrace` creates a histogram with 126 slots, one for each combination of 'votingage' (1 or 0) and `cenrace` (63 possible values for the 2020 Decennial). The value in each slot is the number of records in the region which have those particular values. 
 
 As implemented in the DAS, queries are executed by multi-dimensional matrix multiplications which can be significantly parallelized. The output representations are then perturbed by a specified noise mechanism based on the privacy loss budget associated with the specific query and geographic level. These perturbed measurements are then compressed and saved on the node for subsequent optimizations.
+
+For the P.L. 194-71 redistricting data release (and expected future products), the DAS uses a [discrete gaussian](https://arxiv.org/abs/2004.00010) noise mechanism to generate the noisy measurements.
