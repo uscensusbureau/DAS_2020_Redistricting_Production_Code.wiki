@@ -1,6 +1,6 @@
-The Disclosure Avoidance System (DAS) makes use of high performance computing to process information about the estimated 330 million individuals and 140 million households collected by the Decennial Census in 2020. The DAS is implemented in Python using the PySpark parallel computing library powered by Amazon's Elastic Map Reduce (EMR) service. The EMR service launches a compute cluster consisting of a single driver node and a variable number (2-100) of core nodes. 
+The Disclosure Avoidance System (DAS) makes use of high performance computing to process information about the estimated 330 million individuals and 140 million households collected by the Decennial Census in 2020. The DAS is implemented in Python using the PySpark parallel computing library powered by Amazon's Elastic Map Reduce (EMR) service. The EMR service launches a compute cluster consisting of a single driver node and a variable number (2-100) of core nodes.
 
-Currently, EMR nodes are provisioned with 96 CPU cores, 768GB of RAM, and 4TB of disk space (Amazon instance types `r5.24xlarge` or `r4d.24xlarge`).
+Typically, EMR nodes are provisioned with 96 CPU cores, 768GB of RAM, and 4TB of disk space (Amazon instance types `r5.24xlarge` or `r4d.24xlarge`), though this could reasonably be made smaller or larger (for the very few larger classes of EMR nodes available), depending on the target histogram/schema and product.
 
 The EMR configuration is divided into three components: node configuration, Spark configuration, and Java configuration. These rely on files and scripts fetched from Amazon S3.
 
@@ -14,27 +14,27 @@ Node configuration consists of a sequence of six DAS bootstrap scripts applied t
 
 The bootstrap configuration file can be found in `/etc/profile.d/census_das.sh` where it can be included by shell or Python scripts.
 
-In order to run reliably, we've found it necessary to modify some of the default Java configurations used by EMR. 
+In order to run reliably, we've found it necessary to modify some of the default Java configurations used by EMR.
 
-Spark and Java configurations can be define in run cluster script. 
-  * Spark configuration section in run cluster  
+Spark and Java configurations can be defined in the run cluster script.
+  * Spark configuration section in run cluster
     We have to set variables in spark resources section if they are not set default.
-  * Find the right python driver for spark and spark submit location.   
+  * Find the right python driver for spark and spark submit location.
     PYSPARK_DRIVER_PYTHON, SPARK_SUBMIT
-  * Assign default values to below variables  
-    EXECUTOR_CORES      
-    EXECUTORS_PER_NODE   
-    DRIVER_CORES    
-    DRIVER_MEMORY     
-    EXECUTOR_MEMORY    
-    EXECUTOR_MEMORY_OVERHEAD   
+  * Assign default values to below variables
+    EXECUTOR_CORES
+    EXECUTORS_PER_NODE
+    DRIVER_CORES
+    DRIVER_MEMORY
+    EXECUTOR_MEMORY
+    EXECUTOR_MEMORY_OVERHEAD
     DEFAULT_PARALLELISM
-  * EMR comes with some default java configurations but we have to add extra options. See sample extra java options below    
-    -XX:+UseG1GC    
-    -XX:+UnlockDiagnosticVMOptions    
-    -XX:+G1SummarizeConcMark     
-    -XX:InitiatingHeapOccupancyPercent=35     
-    -verbose:gc     
-    -XX:+PrintGCDetails    
-    -XX:+PrintGCDateStamps      
+  * EMR comes with some default java configurations, but we typically specify extra options. See sample extra java options below
+    -XX:+UseG1GC
+    -XX:+UnlockDiagnosticVMOptions
+    -XX:+G1SummarizeConcMark
+    -XX:InitiatingHeapOccupancyPercent=35
+    -verbose:gc
+    -XX:+PrintGCDetails
+    -XX:+PrintGCDateStamps
     -XX:OnOutOfMemoryError
