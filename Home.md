@@ -1,4 +1,1 @@
-This wiki contains technical documentation for the Census Bureau's Disclosure Avoidance System used in protecting personal information gathered during the 2020 Decennial Census. This particular release consists of the code used to generate the P.L. 94-171 redistricting results. 
-
-
-
+This wiki contains technical documentation for the Census Bureau's Disclosure Avoidance System used in protecting personal information gathered during the 2020 Decennial Census of Population and Housing. This particular release consists of the code used to generate the privacy-protected data used to produce the [Public Law 94-171 product](https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html), which contains tabulations used, notably, for redistricting.
