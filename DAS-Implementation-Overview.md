@@ -1,12 +1,12 @@
-The DAS is a Python Spark (PySpark) application that runs on Amazon Web Services (AWS) Elastic Map Reduce (EMR). The DAS cluster employs a single Driver node and multiple Core nodes for both data storage and computation. Processing proceeds in parallel across the core nodes managed by the driver node and the EMR infrastructure. Inputs are provided and outputs are saved in AWS S3 at locations specified as part of the configuration of a given run of the DAS.
+The DAS is a Python Spark (PySpark) application that runs on Amazon Web Services (AWS) Elastic Map Reduce (EMR). The DAS cluster employs a single Master node (on which the DAS PySpark Driver application is typically deployed) and multiple Core and Task nodes (in which the noisy measurements are taken for each geographic unit, and the mathematical optimization to generate microdata in each parent-children set of geographic units occurs) for both data storage and computation. Processing proceeds in parallel across the core and task nodes managed by the master node and the EMR infrastructure. Inputs are provided and outputs are saved in AWS S3 at locations specified as part of the configuration of a given run of the DAS.
 
 For the P.L. 94-171 redistricting data release, the inputs to the DAS consist of:
 1. Decennial survey data as 52 CEFs (Census Edited Files), as described here.
 2. Geographic data (GRF-C files) indicating geographic IDs in a hierarchy: nation, state, county, census tract, block group, and block.
-3. A **query strategy** (the queries to be measured, while the **workload** is a separate set of queries used to evaluate system performance relative to the 2010 CEF; terminology following the strategy-workload distinction made in [the Matrix Mechanism papers](https://link.springer.com/article/10.1007/s00778-015-0398-x)) consisting of:
-    * a set of queries used to generate histograms and a privacy loss budget associated with each query at each geographic level.
-    * **query orderings** specifying the order in which queries are added to each of the optimization problems used to generate well-formed (non-negative integral) histogram counts.
-    * a set of **invariants** and **constraints** which the output histograms (used to generate protected microdata) must satisfy.
+3. A **query strategy** (the queries to be measured, while the **workload** is a separate set of queries used to evaluate system performance relative to the 2010 CEF; terminology following the strategy-workload distinction made in [the Matrix Mechanism papers](https://link.springer.com/article/10.1007/s00778-015-0398-x)), as well as several key supporting parameters:
+    * a privacy loss budget associated with each query at each geographic level (computed based on related config parameters)
+    * **query orderings** specifying the order in which queries are added to each of the optimization problems used to generate well-formed (non-negative integral) histogram counts
+    * a set of **invariants** and **constraints** which the output histograms (used to generate protected microdata) must satisfy
 
 Before the DAS runs, the input CEFs and GRF-C are validated, checking the numeric ranges of CEF fields and that geographic locations referenced in the CEF are defined in the GRF-C data. Note that for the PL94-171 Production run, the DAS used a subset of the CEF fields; other fields support other Census business processes.
 
@@ -30,4 +30,4 @@ The injection of noise in Step 2 and the subsequent use of those noisy measureme
 
 For the PL94-171 redistricting data release, the workload consisted of 10 queries (with 2,477 possible values) across about 6 million geographic regions at 6 levels (5 for Puerto Rico). Thus, the noisy measurements consisted of roughly 18 million cells (This isn't quite right).
 
-After the four MDF files were generated, they are copied to AWS S3 together with the noisy measurements and other artifacts from the DAS run. These include configuration files, execution logs, and saved application sources and libraries. The contents of this source release was extracted from these logs for the officially published P.L. 94-171 data run.
+After the four MDF files were generated, they are copied to AWS S3 together with the noisy measurements and other artifacts from the DAS run. These include configuration files, execution logs, and saved application sources and libraries. The contents of this source release was extracted from these logs for the officially published P.L. 94-171 Production run.
