@@ -1,0 +1,28 @@
+The following persons (with affiliations indicated, as of 7/9/2019) contributed to the development of the 2020 Disclosure Avoidance System code repository:
+
+1. Philip Leclerc (DAS Team Scientific Lead; U.S. Census Bureau Mathematical Statistician)
+2. Kenneth Haase (DAS Team Engineering Lead; U.S. Census Bureau Senior Computer Scientists)
+3. William Sexton (U.S. Census Bureau Mathematical Statistician; Cornell economics Ph.D. student)
+4. Dan Kifer (Professor at Pennsylvania State University; formerly DAS Team Scientific Lead)
+5. Simson Garfinkel (U.S. DHS Senior Data Scientist; formerly DAS Team Engineering Lead)
+6. Robert Ashmead (Research Scientist, Ohio Colleges of Medicine; formerly U.S. Census Bureau Mathematical Statistician)
+7. Michael Hawes (U.S. Census Bureau Survey Statistician)
+6. Ryan Cummings (U.S. Census Bureau Survey Econonmist)
+7. Brett Moran (U.S. Census Bureau Research Specialist)
+8. Pavel Zhuravlev (U.S. Census Bureau Mathematical Statistican)
+9. Casey Blalock (U.S. Census Mathematical Statistician)
+10. Claudia Molinar (U.S. Census Bureau Contractor/Econometrica/Technical Writer)
+11. Christine Task (U.S. Census Bureau Contractor/Knexus Research Corp.)
+12. Jason Suagee (U.S. Census Bureau Contractor/Knexus Research Corp.)
+13. Jonathan Woodell (U.S. Census Bureau Contractor/Knexus Research Corp.)
+14. Joseph Graus (U.S. Census Bureau Contractor/Knexus Research Corp.)
+15. Micah Heineck (U.S. Census Bureau Contractor/Knexus Research Corp.)
+16. Christine Heiss (U.S. Census Bureau Contractor/Knexus Research Corp.)
+17. Jeffrey Hodges (U.S. Census Bureau Contractor/Knexus Research Corp.)
+18. Gerome Miklau (U.S. Census Bureau Contractor; Professor at University of Massachusetts Amherst; developer of HDMM submodule)
+19. Ryan McKenna (Graduate Student at University of Massachusetts Amherst; developer of HDMM submodule)
+20. George Bissias (Graduate Student at University of Massachusetts Amherst; developer of HDMM submodule)
+21. Ashwin Machanavajjhala (U.S. Census Bureau Contractor; Professor at Duke University; developer of HDMM submodule)
+22. Michael Hay (U.S. Census Bureau Contractor; Professor at Colgate University; developer of HDMM submodule)
+
+
