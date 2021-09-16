@@ -6,7 +6,7 @@ The following persons (with affiliations indicated, as of 7/9/2019) contributed 
 4. Dan Kifer (Professor at Pennsylvania State University; formerly DAS Team Scientific Lead)
 5. Simson Garfinkel (U.S. DHS Senior Data Scientist; formerly DAS Team Engineering Lead)
 6. Robert Ashmead (Research Scientist, Ohio Colleges of Medicine; formerly U.S. Census Bureau Mathematical Statistician)
-7. Michael Hawes (U.S. Census Bureau Survey Statistician)
+7. Michael Hawes (U.S. Census Bureau, Senior Advisor for Data Access and Privacy)
 8. Ryan Cummings (U.S. Census Bureau Survey Econonmist)
 9. Brett Moran (U.S. Census Bureau Research Specialist)
 10. Pavel Zhuravlev (U.S. Census Bureau Mathematical Statistican)
