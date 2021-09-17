@@ -2,13 +2,13 @@
 
 [Background](Background)
 
-[Implementation](Implementation_Overview.md)
-* [Details](Implementation_Details.md)
+[Implementation](Implementation_Overview)
+* [Details](Implementation_Details)
 
-[Components](Components.md)
-* [Queries](Queries.md)
+[Components](Components)
+* [Queries](Queries)
 
-Infrastructure Overview](Infrastructure_Overview.md)
-* [EMR Configuration](EMRConfiguration.md)
+Infrastructure Overview](Infrastructure_Overview)
+* [EMR Configuration](EMRConfiguration)
 
 
