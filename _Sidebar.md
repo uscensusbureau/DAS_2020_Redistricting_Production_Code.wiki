@@ -1,6 +1,6 @@
-[Welcome](Home.md)
+[Welcome](Home)
 
-[Background](Background.md)
+[Background](Background)
 
 [Implementation](Implementation_Overview.md)
 * [Details](Implementation_Details.md)
