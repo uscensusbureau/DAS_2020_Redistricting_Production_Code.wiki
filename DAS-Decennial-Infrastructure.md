@@ -16,7 +16,7 @@ In the AWS environment, the DAS makes direct use of EC2/EBS (compute), S3 (stora
 DAS development relies on shared DevOps services provided by the TI cloud. These include:
 * a Github Enterprise server used for source code management, issues and workflow (Kanban), and configuration management
 * a Jenkins server used for CI testing
-* an Artifactory instance 
+* an Artifactory instance hosting software repositories of packages for Linux (yum) and Python (pypi).
 
 The EMR clusters use AWS-provided AMIs (Amazon Machine Images) running Amazon Linux. All other AWS nodes run RedHat Enterprise Linux.
 
