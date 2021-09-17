@@ -2,13 +2,13 @@
 
 [Background](Background)
 
-[Implementation](Implementation_Overview)
-* [Details](Implementation_Details)
+[DAS Implementation](DAS-Implementation-Overview)
+* [Implementation Details](DAS-Implementation-Details)
 
-[Components](Components)
-* [Queries](Queries)
+[DAS Components](DAS-Components)
+* [DAS Query Objects](DAS-Queries)
 
-Infrastructure Overview](Infrastructure_Overview)
-* [EMR Configuration](EMRConfiguration)
+[DAS Infrastructure](DAS-Decennial-Infrastructure)
+* [EMR Configuration](DAS-EMR-Configuration)
 
 
