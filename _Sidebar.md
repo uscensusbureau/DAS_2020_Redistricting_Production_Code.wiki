@@ -1,5 +1,3 @@
-[Welcome](Home)
-
 [Background](Background)
 
 [DAS Implementation](DAS-Implementation-Overview)
