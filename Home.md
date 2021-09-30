@@ -58,7 +58,7 @@ Here are scientific papers about the semantics, mathematics, and design of the D
 
 * [Census TopDown Algorithm: Differentially Private Data, Incremental Schemas, and Consistency with Public Knowledge]() under review at Harvard Data Science Review.
 * [Geographic Spines in the 2020 Census Disclosure Avoidance System TopDown Algorithm](https://www.census.gov/library/working-papers/2021/adrm/geographic-spines.html).
-* [An Uncertainty Principle is a Price of Privacy-Preserving Microdata]() forthcoming NeurIPS, in final preparation.
+* [An Uncertainty Principle is a Price of Privacy-Preserving Microdata]() forthcoming NeurIPS 2021 Conference, in final preparation.
 * [Privacy Semantics of the Disclosure Avoidance System for the 2020 Census]() in peer review.
 
 As papers become available and new relevant papers are added, this
