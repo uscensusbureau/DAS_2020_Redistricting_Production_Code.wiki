@@ -63,5 +63,6 @@ Here are scientific papers about the semantics, mathematics, and design of the D
 
 As papers become available and new relevant papers are added, this
 page will be updated and electronic copies will be placed in the
-`docs` subdirectory of this repository.
-
+`docs` subdirectory of this repository. To receive regular updates on
+new papers, releases, and results, subscribe to our
+[newsletter](https://www.census.gov/programs-surveys/decennial-census/decade/2020/planning-management/process/disclosure-avoidance/2020-das-updates.html).
