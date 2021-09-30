@@ -52,5 +52,16 @@ documentation will be added as it becomes available.
 * [Authors](Authors) lists some key contributors to the creation and
 application of the Decennial DAS whose contributions are gratefully acknowledge.
 
+# Publications
 
+Here are scientific papers about the semantics, mathematics, and design of the DAS system. 
+
+* [Census TopDown Algorithm: Differentially Private Data, Incremental Schemas, and Consistency with Public Knowledge]() forthcoming, in peer review.
+* [Geographic Spines in the 2020 Census Disclosure Avoidance System TopDown Algorithm](https://www.census.gov/library/working-papers/2021/adrm/geographic-spines.html) forthcoming, in peer review.
+* [An Uncertainty Principle is a Price of Privacy-Preserving Microdata]() forthcoming, in peer review.
+* [Privacy Semantics of the Disclosure Avoidance System for the 2020 Census]() forthcoming, in peer review
+
+As papers become available and new relevant papers are added, this
+page will be updated and electronic copies will be placed in the
+`docs` subdirectory of this repository.
 
