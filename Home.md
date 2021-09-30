@@ -20,16 +20,16 @@ documentation will be added as it becomes available.
 
 # Annotated Table of Contents
 
-* [Background](Background.md) describes the purpose of the US
-  Decennial Census and motivates the need for "disclosure avoidance"
+* [Background](Background.md) describes the purpose of the 2020 Census 
+  and motivates the need for disclosure avoidance
   in published tabulations. It also summarizes the history of
   disclosure avoidance methods in past censuses and the underlying
   design decisions for the 2020 DAS.
 
 * [DAS Implementation](DAS-Implementation-Overview) describes the
-  implementation of the 2020 DAS and in particular of the "Top Down
-  Algorithm" (TDA) used to produce privacy-protected block-level
-  microdata used for generating the P.L. 94-171 tabulations.
+  implementation of the 2020 DAS and in particular of the TopDown
+  Algorithm (TDA) used to produce privacy-protected block-level
+  microdata used for generating the redistricting tabulations.
 
     * [Implementation Details](DAS-Implementation-Details) goes into more
 	in-depth description of the individual phases of the TDA,
@@ -42,15 +42,15 @@ documentation will be added as it becomes available.
     of the DAS software architecture.
 
 * [DAS Infrastructure](DAS-Decennial-Infrastructure) describes the
-  computational infrastructure used for processing the 330 million
-  individuals and 156 million households enumerated by the 2020
+  computational infrastructure used for processing the 331 million
+  individuals and 156 million living quarters (housing units and occupied group quarters) enumerated by the 2020
   Census. The DAS ran in a secure cloud environment and took advantage
   of a high performance computing platform called "Elastic Map Reduce."
     * [EMR Configuration](DAS-EMR-Configuration) describes the configuration of
       individual nodes within the EMR clusters used for the DAS.
 
 * [Authors](Authors) lists some key contributors to the creation and
-application of the Decennial DAS whose contributions are gratefully acknkowledge.
+application of the Decennial DAS whose contributions are gratefully acknowledge.
 
 
 
