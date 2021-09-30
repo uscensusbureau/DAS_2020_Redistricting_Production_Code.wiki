@@ -2,7 +2,7 @@ The following persons (with affiliations indicated, as of 7/9/2019) contributed 
 
 1. Philip Leclerc (DAS Team Scientific Lead; U.S. Census Bureau Mathematical Statistician)
 2. Dan Kifer (Professor at Pennsylvania State University; formerly U.S. Census Bureau Computer Scientist DAS Team Scientific Lead)
-3. Kenneth Haase (DAS Team Engineering Lead; U.S. Census Bureau Senior Computer Scientist)
+3. Kenneth Haase  (DAS Team Engineering Lead; U.S. Census Bureau Senior Computer Scientist)
 4. Simson Garfinkel (U.S. DHS Senior Data Scientist; formerly U.S. Census Bureau Senior Computer Scientist DAS Team Engineering Lead)
 5. Robert Ashmead (U.S. Census Bureau Mathematical Statistician; Research Scientist, Ohio Colleges of Medicine)
 6. William Sexton (U.S. Census Bureau Contractor/Tumult Labs; formerly U.S. Census Bureau Mathematical Statistician)
