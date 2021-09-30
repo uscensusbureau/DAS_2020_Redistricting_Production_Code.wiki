@@ -45,7 +45,7 @@ documentation will be added as it becomes available.
   computational infrastructure used for processing the 331 million
   individuals and 156 million living quarters (housing units and occupied group quarters) enumerated by the 2020
   Census. The DAS ran in a secure cloud environment and took advantage
-  of a high performance computing platform called "Elastic Map Reduce."
+  of a high performance computing platform called "Elastic Map Reduce" (EMR).
     * [EMR Configuration](DAS-EMR-Configuration) describes the configuration of
       individual nodes within the EMR clusters used for the DAS.
 

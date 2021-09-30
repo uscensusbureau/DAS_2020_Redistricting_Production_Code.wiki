@@ -1,4 +1,12 @@
-For the 2020 Census, the DAS development and production was based in an AWS GovCloud instance managed by a technical integrator under contract to the Census Bureau. This was known as the TI Cloud and consisted of three environments for the DAS and a management environment shared with other Decennial activities.
+This is an overview of the implementation of the DAS used protecting
+personal information in the 2020 Decennial data products. More details
+can be found [here](DAS-Implementation-Details).
+
+For the 2020 Census, the DAS development and production was based in
+an AWS GovCloud instance managed by a technical integrator under
+contract to the Census Bureau. This was known as the TI Cloud and
+consisted of three environments for the DAS and a management
+environment shared with other Decennial activities.
 
 # Environments
 
